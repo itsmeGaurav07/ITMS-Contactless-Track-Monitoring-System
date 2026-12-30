@@ -1,0 +1,2724 @@
+(kicad_sch 
+  (version 20230121) 
+  (generator eeschema) 
+  (uuid "d95ba4e5-6130-5de5-8451-545398353ada") 
+  (paper "A3") 
+  (title_block 
+    (title "ITMS Interface PCB - D. Quadrature encoder") 
+    (rev "A-prototype") 
+    (company "Indigenous ITMS")) 
+  (lib_symbols 
+    (symbol "ITMS:C" 
+      (pin_numbers hide) 
+      (pin_names 
+        (offset 0.254)) 
+      (in_bom yes) 
+      (on_board yes) 
+      (property "Reference" "C" 
+        (at 0.635 2.54 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) 
+          (justify left))) 
+      (property "Value" "C" 
+        (at 0.635 -2.54 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) 
+          (justify left))) 
+      (property "Footprint" "" 
+        (at 0.9652 -3.81 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "Datasheet" "~" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_keywords" "cap capacitor" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_description" "Unpolarized capacitor" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_fp_filters" "C_*" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (symbol "C_0_1" 
+        (polyline 
+          (pts 
+            (xy -2.032 -0.762) 
+            (xy 2.032 -0.762)) 
+          (stroke 
+            (width 0.508) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy -2.032 0.762) 
+            (xy 2.032 0.762)) 
+          (stroke 
+            (width 0.508) 
+            (type default)) 
+          (fill 
+            (type none)))) 
+      (symbol "C_1_1" 
+        (pin passive line 
+          (at 0 3.81 270) 
+          (length 2.794) 
+          (name "~" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "1" 
+            (effects 
+              (font 
+                (size 1.27 1.27))))) 
+        (pin passive line 
+          (at 0 -3.81 90) 
+          (length 2.794) 
+          (name "~" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "2" 
+            (effects 
+              (font 
+                (size 1.27 1.27))))))) 
+    (symbol "ITMS:Conn_01x02" 
+      (pin_names 
+        (offset 1.016) hide) 
+      (in_bom yes) 
+      (on_board yes) 
+      (property "Reference" "J" 
+        (at 0 2.54 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)))) 
+      (property "Value" "Conn_01x02" 
+        (at 0 -5.08 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)))) 
+      (property "Footprint" "" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "Datasheet" "~" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_keywords" "connector" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_fp_filters" "Connector*:*_1x??_*" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (symbol "Conn_01x02_1_1" 
+        (rectangle 
+          (start -1.27 -2.413) 
+          (end 0 -2.667) 
+          (stroke 
+            (width 0.1524) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (rectangle 
+          (start -1.27 0.127) 
+          (end 0 -0.127) 
+          (stroke 
+            (width 0.1524) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (rectangle 
+          (start -1.27 1.27) 
+          (end 1.27 -3.81) 
+          (stroke 
+            (width 0.254) 
+            (type default)) 
+          (fill 
+            (type background))) 
+        (pin passive line 
+          (at -5.08 0 0) 
+          (length 3.81) 
+          (name "Pin_1" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "1" 
+            (effects 
+              (font 
+                (size 1.27 1.27))))) 
+        (pin passive line 
+          (at -5.08 -2.54 0) 
+          (length 3.81) 
+          (name "Pin_2" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "2" 
+            (effects 
+              (font 
+                (size 1.27 1.27))))))) 
+    (symbol "ITMS:D_TVS" 
+      (pin_numbers hide) 
+      (pin_names 
+        (offset 1.016) hide) 
+      (in_bom yes) 
+      (on_board yes) 
+      (property "Reference" "D" 
+        (at 0 2.54 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)))) 
+      (property "Value" "D_TVS" 
+        (at 0 -2.54 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)))) 
+      (property "Footprint" "" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "Datasheet" "~" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_keywords" "diode TVS thyrector" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_description" "Bidirectional transient-voltage-suppression diode" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (symbol "D_TVS_0_1" 
+        (polyline 
+          (pts 
+            (xy 1.27 0) 
+            (xy -1.27 0)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy 0.508 1.27) 
+            (xy 0 1.27) 
+            (xy 0 -1.27) 
+            (xy -0.508 -1.27)) 
+          (stroke 
+            (width 0.254) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy -2.54 1.27) 
+            (xy -2.54 -1.27) 
+            (xy 2.54 1.27) 
+            (xy 2.54 -1.27) 
+            (xy -2.54 1.27)) 
+          (stroke 
+            (width 0.254) 
+            (type default)) 
+          (fill 
+            (type none)))) 
+      (symbol "D_TVS_1_1" 
+        (pin passive line 
+          (at -3.81 0 0) 
+          (length 2.54) 
+          (name "A1" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "1" 
+            (effects 
+              (font 
+                (size 1.27 1.27))))) 
+        (pin passive line 
+          (at 3.81 0 180) 
+          (length 2.54) 
+          (name "A2" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "2" 
+            (effects 
+              (font 
+                (size 1.27 1.27))))))) 
+    (symbol "ITMS:D_Zener" 
+      (pin_numbers hide) 
+      (pin_names 
+        (offset 1.016) hide) 
+      (in_bom yes) 
+      (on_board yes) 
+      (property "Reference" "D" 
+        (at 0 2.54 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)))) 
+      (property "Value" "D_Zener" 
+        (at 0 -2.54 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)))) 
+      (property "Footprint" "" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "Datasheet" "~" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_keywords" "diode" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_description" "Zener diode" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (symbol "D_Zener_0_1" 
+        (polyline 
+          (pts 
+            (xy 1.27 0) 
+            (xy -1.27 0)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy -1.27 -1.27) 
+            (xy -1.27 1.27) 
+            (xy -0.762 1.27)) 
+          (stroke 
+            (width 0.254) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy 1.27 -1.27) 
+            (xy 1.27 1.27) 
+            (xy -1.27 0) 
+            (xy 1.27 -1.27)) 
+          (stroke 
+            (width 0.254) 
+            (type default)) 
+          (fill 
+            (type none)))) 
+      (symbol "D_Zener_1_1" 
+        (pin passive line 
+          (at -3.81 0 0) 
+          (length 2.54) 
+          (name "K" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "1" 
+            (effects 
+              (font 
+                (size 1.27 1.27))))) 
+        (pin passive line 
+          (at 3.81 0 180) 
+          (length 2.54) 
+          (name "A" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "2" 
+            (effects 
+              (font 
+                (size 1.27 1.27))))))) 
+    (symbol "ITMS:Polyfuse" 
+      (pin_numbers hide) 
+      (pin_names 
+        (offset 0)) 
+      (in_bom yes) 
+      (on_board yes) 
+      (property "Reference" "F" 
+        (at -2.54 0 90) 
+        (effects 
+          (font 
+            (size 1.27 1.27)))) 
+      (property "Value" "Polyfuse" 
+        (at 2.54 0 90) 
+        (effects 
+          (font 
+            (size 1.27 1.27)))) 
+      (property "Footprint" "" 
+        (at 1.27 -5.08 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) 
+          (justify left) hide)) 
+      (property "Datasheet" "~" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_keywords" "resettable fuse PTC PPTC polyfuse polyswitch" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_description" "Resettable fuse, polymeric positive temperature coefficient" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_fp_filters" "*polyfuse* *PTC*" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (symbol "Polyfuse_0_1" 
+        (rectangle 
+          (start -0.762 2.54) 
+          (end 0.762 -2.54) 
+          (stroke 
+            (width 0.254) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy 0 2.54) 
+            (xy 0 -2.54)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy -1.524 2.54) 
+            (xy -1.524 1.524) 
+            (xy 1.524 -1.524) 
+            (xy 1.524 -2.54)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none)))) 
+      (symbol "Polyfuse_1_1" 
+        (pin passive line 
+          (at 0 3.81 270) 
+          (length 1.27) 
+          (name "~" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "1" 
+            (effects 
+              (font 
+                (size 1.27 1.27))))) 
+        (pin passive line 
+          (at 0 -3.81 90) 
+          (length 1.27) 
+          (name "~" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "2" 
+            (effects 
+              (font 
+                (size 1.27 1.27))))))) 
+    (symbol "ITMS:R" 
+      (pin_numbers hide) 
+      (pin_names 
+        (offset 0)) 
+      (in_bom yes) 
+      (on_board yes) 
+      (property "Reference" "R" 
+        (at 2.032 0 90) 
+        (effects 
+          (font 
+            (size 1.27 1.27)))) 
+      (property "Value" "R" 
+        (at 0 0 90) 
+        (effects 
+          (font 
+            (size 1.27 1.27)))) 
+      (property "Footprint" "" 
+        (at -1.778 0 90) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "Datasheet" "~" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_keywords" "R res resistor" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_description" "Resistor" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_fp_filters" "R_*" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (symbol "R_0_1" 
+        (rectangle 
+          (start -1.016 -2.54) 
+          (end 1.016 2.54) 
+          (stroke 
+            (width 0.254) 
+            (type default)) 
+          (fill 
+            (type none)))) 
+      (symbol "R_1_1" 
+        (pin passive line 
+          (at 0 3.81 270) 
+          (length 1.27) 
+          (name "~" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "1" 
+            (effects 
+              (font 
+                (size 1.27 1.27))))) 
+        (pin passive line 
+          (at 0 -3.81 90) 
+          (length 1.27) 
+          (name "~" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "2" 
+            (effects 
+              (font 
+                (size 1.27 1.27))))))) 
+    (symbol "ITMS:Screw_Terminal_01x04" 
+      (pin_names 
+        (offset 1.016) hide) 
+      (in_bom yes) 
+      (on_board yes) 
+      (property "Reference" "J" 
+        (at 0 5.08 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)))) 
+      (property "Value" "Screw_Terminal_01x04" 
+        (at 0 -7.62 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)))) 
+      (property "Footprint" "" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "Datasheet" "~" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_keywords" "screw terminal" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_description" "Generic screw terminal, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_fp_filters" "TerminalBlock*:*" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (symbol "Screw_Terminal_01x04_1_1" 
+        (rectangle 
+          (start -1.27 3.81) 
+          (end 1.27 -6.35) 
+          (stroke 
+            (width 0.254) 
+            (type default)) 
+          (fill 
+            (type background))) 
+        (circle 
+          (center 0 -5.08) 
+          (radius 0.635) 
+          (stroke 
+            (width 0.1524) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (circle 
+          (center 0 -2.54) 
+          (radius 0.635) 
+          (stroke 
+            (width 0.1524) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy -0.5334 -4.7498) 
+            (xy 0.3302 -5.588)) 
+          (stroke 
+            (width 0.1524) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy -0.5334 -2.2098) 
+            (xy 0.3302 -3.048)) 
+          (stroke 
+            (width 0.1524) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy -0.5334 0.3302) 
+            (xy 0.3302 -0.508)) 
+          (stroke 
+            (width 0.1524) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy -0.5334 2.8702) 
+            (xy 0.3302 2.032)) 
+          (stroke 
+            (width 0.1524) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy -0.3556 -4.572) 
+            (xy 0.508 -5.4102)) 
+          (stroke 
+            (width 0.1524) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy -0.3556 -2.032) 
+            (xy 0.508 -2.8702)) 
+          (stroke 
+            (width 0.1524) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy -0.3556 0.508) 
+            (xy 0.508 -0.3302)) 
+          (stroke 
+            (width 0.1524) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy -0.3556 3.048) 
+            (xy 0.508 2.2098)) 
+          (stroke 
+            (width 0.1524) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (circle 
+          (center 0 0) 
+          (radius 0.635) 
+          (stroke 
+            (width 0.1524) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (circle 
+          (center 0 2.54) 
+          (radius 0.635) 
+          (stroke 
+            (width 0.1524) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (pin passive line 
+          (at -5.08 2.54 0) 
+          (length 3.81) 
+          (name "Pin_1" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "1" 
+            (effects 
+              (font 
+                (size 1.27 1.27))))) 
+        (pin passive line 
+          (at -5.08 0 0) 
+          (length 3.81) 
+          (name "Pin_2" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "2" 
+            (effects 
+              (font 
+                (size 1.27 1.27))))) 
+        (pin passive line 
+          (at -5.08 -2.54 0) 
+          (length 3.81) 
+          (name "Pin_3" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "3" 
+            (effects 
+              (font 
+                (size 1.27 1.27))))) 
+        (pin passive line 
+          (at -5.08 -5.08 0) 
+          (length 3.81) 
+          (name "Pin_4" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "4" 
+            (effects 
+              (font 
+                (size 1.27 1.27))))))) 
+    (symbol "ITMS:SolderJumper_3_Open" 
+      (pin_names 
+        (offset 0) hide) 
+      (in_bom yes) 
+      (on_board yes) 
+      (property "Reference" "JP" 
+        (at -2.54 -2.54 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)))) 
+      (property "Value" "SolderJumper_3_Open" 
+        (at 0 2.794 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)))) 
+      (property "Footprint" "" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "Datasheet" "~" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_keywords" "Solder Jumper SPDT" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_description" "Solder Jumper, 3-pole, open" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_fp_filters" "SolderJumper*Open*" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (symbol "SolderJumper_3_Open_0_1" 
+        (arc 
+          (start -1.016 1.016) 
+          (mid -2.0276 0) 
+          (end -1.016 -1.016) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (arc 
+          (start -1.016 1.016) 
+          (mid -2.0276 0) 
+          (end -1.016 -1.016) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type outline))) 
+        (rectangle 
+          (start -0.508 1.016) 
+          (end 0.508 -1.016) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type outline))) 
+        (polyline 
+          (pts 
+            (xy -2.54 0) 
+            (xy -2.032 0)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy -1.016 1.016) 
+            (xy -1.016 -1.016)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy 0 -1.27) 
+            (xy 0 -1.016)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy 1.016 1.016) 
+            (xy 1.016 -1.016)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (polyline 
+          (pts 
+            (xy 2.54 0) 
+            (xy 2.032 0)) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (arc 
+          (start 1.016 -1.016) 
+          (mid 2.0276 0) 
+          (end 1.016 1.016) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none))) 
+        (arc 
+          (start 1.016 -1.016) 
+          (mid 2.0276 0) 
+          (end 1.016 1.016) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type outline)))) 
+      (symbol "SolderJumper_3_Open_1_1" 
+        (pin passive line 
+          (at -5.08 0 0) 
+          (length 2.54) 
+          (name "A" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "1" 
+            (effects 
+              (font 
+                (size 1.27 1.27))))) 
+        (pin passive line 
+          (at 0 -3.81 90) 
+          (length 2.54) 
+          (name "C" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "2" 
+            (effects 
+              (font 
+                (size 1.27 1.27))))) 
+        (pin passive line 
+          (at 5.08 0 180) 
+          (length 2.54) 
+          (name "B" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "3" 
+            (effects 
+              (font 
+                (size 1.27 1.27))))))) 
+    (symbol "ITMS:TestPoint" 
+      (pin_numbers hide) 
+      (pin_names 
+        (offset 0.762) hide) 
+      (in_bom yes) 
+      (on_board yes) 
+      (property "Reference" "TP" 
+        (at 0 6.858 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)))) 
+      (property "Value" "TestPoint" 
+        (at 0 5.08 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)))) 
+      (property "Footprint" "" 
+        (at 5.08 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "Datasheet" "~" 
+        (at 5.08 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_keywords" "test point tp" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_description" "test point" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_fp_filters" "Pin* Test*" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (symbol "TestPoint_0_1" 
+        (circle 
+          (center 0 3.302) 
+          (radius 0.762) 
+          (stroke 
+            (width 0) 
+            (type default)) 
+          (fill 
+            (type none)))) 
+      (symbol "TestPoint_1_1" 
+        (pin passive line 
+          (at 0 0 90) 
+          (length 2.54) 
+          (name "1" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))) 
+          (number "1" 
+            (effects 
+              (font 
+                (size 1.27 1.27)))))))) 
+  (symbol 
+    (lib_id "ITMS:Screw_Terminal_01x04") 
+    (at 46.99 45.72 0) 
+    (unit 1) 
+    (in_bom yes) 
+    (on_board yes) 
+    (dnp no) 
+    (uuid "97f7a715-2346-54cc-b1b9-935998dde43a") 
+    (property "Reference" "J3" 
+      (at 46.99 35.91 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Value" "ENCODER" 
+      (at 46.99 38.41 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Footprint" "ITMS:TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal" 
+      (at 46.99 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Datasheet" "" 
+      (at 46.99 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "MPN" "MKDS 1,5/ 4-5,08" 
+      (at 46.99 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Manufacturer" "Phoenix Contact" 
+      (at 46.99 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (pin "1" 
+      (uuid "f5b354ca-c4d3-5a4a-9200-5a526fff6655")) 
+    (pin "2" 
+      (uuid "4d074218-1c4d-52fa-b29f-7a5ffea38c3d")) 
+    (pin "3" 
+      (uuid "0b320242-c2ae-5ce5-826b-d9cc44c0ed70")) 
+    (pin "4" 
+      (uuid "c7609cbd-f575-5f9a-8aaa-0b5af14ac7c6")) 
+    (instances 
+      (project "ITMS_INTERFACE_PCB" 
+        (path "/58c9365f-ec30-52a7-98fc-0e15b15bee29/d95ba4e5-6130-5de5-8451-545398353ada" 
+          (reference "J3") 
+          (unit 1))))) 
+  (wire 
+    (pts 
+      (xy 41.91 43.18) 
+      (xy 39.37 43.18)) 
+    (stroke 
+      (width 0) 
+      (type default)) 
+    (uuid "ee6a5759-5dc4-5eb9-9c24-8a0afed45e58")) 
+  (global_label "ENC_VCC" 
+    (shape passive) 
+    (at 39.37 43.18 180) 
+    (fields_autoplaced) 
+    (effects 
+      (font 
+        (size 1.0 1.0)) 
+      (justify right)) 
+    (uuid "d2a59344-44c5-58d5-9bd6-2fabe374b567") 
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" 
+      (at 39.37 43.18 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide))) 
+  (wire 
+    (pts 
+      (xy 41.91 45.72) 
+      (xy 39.37 45.72)) 
+    (stroke 
+      (width 0) 
+      (type default)) 
+    (uuid "70c5ae97-70e1-50cf-975a-eef4d7a7f6c4")) 
+  (global_label "ENC_A_IN" 
+    (shape passive) 
+    (at 39.37 45.72 180) 
+    (fields_autoplaced) 
+    (effects 
+      (font 
+        (size 1.0 1.0)) 
+      (justify right)) 
+    (uuid "db25b17a-7e61-5d53-a72e-1c38da15dd0e") 
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" 
+      (at 39.37 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide))) 
+  (wire 
+    (pts 
+      (xy 41.91 48.26) 
+      (xy 39.37 48.26)) 
+    (stroke 
+      (width 0) 
+      (type default)) 
+    (uuid "a26e41d2-0cad-5ca4-9976-72e21f62f966")) 
+  (global_label "ENC_B_IN" 
+    (shape passive) 
+    (at 39.37 48.26 180) 
+    (fields_autoplaced) 
+    (effects 
+      (font 
+        (size 1.0 1.0)) 
+      (justify right)) 
+    (uuid "50fe90af-b621-5937-a084-2f2d0ced57e9") 
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" 
+      (at 39.37 48.26 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide))) 
+  (wire 
+    (pts 
+      (xy 41.91 50.80) 
+      (xy 39.37 50.80)) 
+    (stroke 
+      (width 0) 
+      (type default)) 
+    (uuid "73521796-c1df-5aa4-8235-3f7b7a1494a2")) 
+  (global_label "GND" 
+    (shape passive) 
+    (at 39.37 50.80 180) 
+    (fields_autoplaced) 
+    (effects 
+      (font 
+        (size 1.0 1.0)) 
+      (justify right)) 
+    (uuid "36e468a5-751e-5f9c-a765-a828e55f3be6") 
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" 
+      (at 39.37 50.80 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide))) 
+  (symbol 
+    (lib_id "ITMS:SolderJumper_3_Open") 
+    (at 109.22 45.72 0) 
+    (unit 1) 
+    (in_bom no) 
+    (on_board yes) 
+    (dnp no) 
+    (uuid "0187822f-b991-587e-934c-5cd8ba5cacd1") 
+    (property "Reference" "JP1" 
+      (at 109.22 35.91 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Value" "ENC 5V/VIN" 
+      (at 109.22 38.41 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Footprint" "ITMS:SolderJumper-3_P1.3mm_Open_Pad1.0x1.5mm" 
+      (at 109.22 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Datasheet" "" 
+      (at 109.22 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "MPN" "" 
+      (at 109.22 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Manufacturer" "" 
+      (at 109.22 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (pin "1" 
+      (uuid "ac8e9a0b-d744-570c-889e-a9427ef17138")) 
+    (pin "2" 
+      (uuid "486aa197-15c3-582f-acf4-2a7bec56c521")) 
+    (pin "3" 
+      (uuid "47c4525a-8353-51c7-877c-22aad41f48d4")) 
+    (instances 
+      (project "ITMS_INTERFACE_PCB" 
+        (path "/58c9365f-ec30-52a7-98fc-0e15b15bee29/d95ba4e5-6130-5de5-8451-545398353ada" 
+          (reference "JP1") 
+          (unit 1))))) 
+  (wire 
+    (pts 
+      (xy 104.14 45.72) 
+      (xy 101.60 45.72)) 
+    (stroke 
+      (width 0) 
+      (type default)) 
+    (uuid "57726fe3-efab-513c-94d9-3485bbdce787")) 
+  (global_label "+5V" 
+    (shape passive) 
+    (at 101.60 45.72 180) 
+    (fields_autoplaced) 
+    (effects 
+      (font 
+        (size 1.0 1.0)) 
+      (justify right)) 
+    (uuid "2a36b01e-61e0-51ea-b11c-a0c00f7d461e") 
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" 
+      (at 101.60 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide))) 
+  (wire 
+    (pts 
+      (xy 109.22 49.53) 
+      (xy 109.22 52.07)) 
+    (stroke 
+      (width 0) 
+      (type default)) 
+    (uuid "3c0d94f7-0c2d-5790-88cf-d2c9890d549e")) 
+  (global_label "ENC_SUP" 
+    (shape passive) 
+    (at 109.22 52.07 270) 
+    (fields_autoplaced) 
+    (effects 
+      (font 
+        (size 1.0 1.0)) 
+      (justify right)) 
+    (uuid "98003d6a-912d-53ef-be81-e578271a9eb8") 
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" 
+      (at 109.22 52.07 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide))) 
+  (wire 
+    (pts 
+      (xy 114.30 45.72) 
+      (xy 116.84 45.72)) 
+    (stroke 
+      (width 0) 
+      (type default)) 
+    (uuid "f4ad5a66-91f0-5169-b54d-05e613f1c8f9")) 
+  (global_label "VPROT" 
+    (shape passive) 
+    (at 116.84 45.72 0) 
+    (fields_autoplaced) 
+    (effects 
+      (font 
+        (size 1.0 1.0)) 
+      (justify left)) 
+    (uuid "9b3c2d7a-f1f9-5ce2-ac08-d9135cb828e0") 
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" 
+      (at 116.84 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide))) 
+  (symbol 
+    (lib_id "ITMS:Polyfuse") 
+    (at 170.18 45.72 0) 
+    (unit 1) 
+    (in_bom yes) 
+    (on_board yes) 
+    (dnp no) 
+    (uuid "0160d87b-932d-55ac-8d7c-9f4cced4e8f8") 
+    (property "Reference" "F2" 
+      (at 170.18 35.91 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Value" "0.5A/60V" 
+      (at 170.18 38.41 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Footprint" "ITMS:Fuse_1812_4532Metric" 
+      (at 170.18 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Datasheet" "" 
+      (at 170.18 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "MPN" "1812L050/60PR" 
+      (at 170.18 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Manufacturer" "Littelfuse" 
+      (at 170.18 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (pin "1" 
+      (uuid "15fe0e57-3803-55bc-8afd-d0858404bb95")) 
+    (pin "2" 
+      (uuid "e7dd15b8-9f3e-5c8c-898a-c02a272577ea")) 
+    (instances 
+      (project "ITMS_INTERFACE_PCB" 
+        (path "/58c9365f-ec30-52a7-98fc-0e15b15bee29/d95ba4e5-6130-5de5-8451-545398353ada" 
+          (reference "F2") 
+          (unit 1))))) 
+  (wire 
+    (pts 
+      (xy 170.18 41.91) 
+      (xy 170.18 39.37)) 
+    (stroke 
+      (width 0) 
+      (type default)) 
+    (uuid "68567121-a550-5d75-8707-f9e3db3a9922")) 
+  (global_label "ENC_SUP" 
+    (shape passive) 
+    (at 170.18 39.37 90) 
+    (fields_autoplaced) 
+    (effects 
+      (font 
+        (size 1.0 1.0)) 
+      (justify left)) 
+    (uuid "a36f04e6-0f47-5796-afbf-e3c002397dd6") 
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" 
+      (at 170.18 39.37 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide))) 
+  (wire 
+    (pts 
+      (xy 170.18 49.53) 
+      (xy 170.18 52.07)) 
+    (stroke 
+      (width 0) 
+      (type default)) 
+    (uuid "022ed28b-9d7a-5409-8b53-8f39839efc69")) 
+  (global_label "ENC_VCC" 
+    (shape passive) 
+    (at 170.18 52.07 270) 
+    (fields_autoplaced) 
+    (effects 
+      (font 
+        (size 1.0 1.0)) 
+      (justify right)) 
+    (uuid "4dc3493c-0941-50e8-b644-8d2880b593fe") 
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" 
+      (at 170.18 52.07 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide))) 
+  (symbol 
+    (lib_id "ITMS:D_TVS") 
+    (at 231.14 45.72 0) 
+    (unit 1) 
+    (in_bom yes) 
+    (on_board yes) 
+    (dnp no) 
+    (uuid "5ef02305-b771-5733-8c9e-19aa3cce6d82") 
+    (property "Reference" "D8" 
+      (at 231.14 35.91 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Value" "SMAJ28A" 
+      (at 231.14 38.41 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Footprint" "ITMS:D_SMA" 
+      (at 231.14 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Datasheet" "" 
+      (at 231.14 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "MPN" "SMAJ28A" 
+      (at 231.14 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Manufacturer" "Littelfuse" 
+      (at 231.14 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (pin "1" 
+      (uuid "ad7013f4-d742-5fe6-ab66-a9920f494df9")) 
+    (pin "2" 
+      (uuid "0f703612-2335-5625-a94d-bc4e189f5015")) 
+    (instances 
+      (project "ITMS_INTERFACE_PCB" 
+        (path "/58c9365f-ec30-52a7-98fc-0e15b15bee29/d95ba4e5-6130-5de5-8451-545398353ada" 
+          (reference "D8") 
+          (unit 1))))) 
+  (wire 
+    (pts 
+      (xy 227.33 45.72) 
+      (xy 224.79 45.72)) 
+    (stroke 
+      (width 0) 
+      (type default)) 
+    (uuid "c9ad0a9e-f163-5592-841e-ebf603c286de")) 
+  (global_label "ENC_A_IN" 
+    (shape passive) 
+    (at 224.79 45.72 180) 
+    (fields_autoplaced) 
+    (effects 
+      (font 
+        (size 1.0 1.0)) 
+      (justify right)) 
+    (uuid "2d82e503-4943-532d-ba5c-151ea8694d0f") 
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" 
+      (at 224.79 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide))) 
+  (wire 
+    (pts 
+      (xy 234.95 45.72) 
+      (xy 237.49 45.72)) 
+    (stroke 
+      (width 0) 
+      (type default)) 
+    (uuid "19e2f306-38c4-58ce-a3ea-c5b2d1522d6e")) 
+  (global_label "GND" 
+    (shape passive) 
+    (at 237.49 45.72 0) 
+    (fields_autoplaced) 
+    (effects 
+      (font 
+        (size 1.0 1.0)) 
+      (justify left)) 
+    (uuid "4a7aecc9-047e-573c-95aa-08ad9d21b9dc") 
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" 
+      (at 237.49 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide))) 
+  (symbol 
+    (lib_id "ITMS:R") 
+    (at 290.83 45.72 0) 
+    (unit 1) 
+    (in_bom yes) 
+    (on_board yes) 
+    (dnp no) 
+    (uuid "5edb1962-3b49-542c-9797-ff92d8e95e80") 
+    (property "Reference" "R19" 
+      (at 290.83 35.91 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Value" "4.7k" 
+      (at 290.83 38.41 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Footprint" "ITMS:R_0805_2012Metric" 
+      (at 290.83 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Datasheet" "" 
+      (at 290.83 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "MPN" "RC0805FR-074K7L" 
+      (at 290.83 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Manufacturer" "Yageo" 
+      (at 290.83 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (pin "1" 
+      (uuid "1945c252-0827-524e-bcc9-c4af145cee32")) 
+    (pin "2" 
+      (uuid "2109e69d-b9fa-5815-a9d0-560b49f1d0dd")) 
+    (instances 
+      (project "ITMS_INTERFACE_PCB" 
+        (path "/58c9365f-ec30-52a7-98fc-0e15b15bee29/d95ba4e5-6130-5de5-8451-545398353ada" 
+          (reference "R19") 
+          (unit 1))))) 
+  (wire 
+    (pts 
+      (xy 290.83 41.91) 
+      (xy 290.83 39.37)) 
+    (stroke 
+      (width 0) 
+      (type default)) 
+    (uuid "00cd6a4c-fc63-52b4-8f7c-8a2ba7235796")) 
+  (global_label "ENC_A_IN" 
+    (shape passive) 
+    (at 290.83 39.37 90) 
+    (fields_autoplaced) 
+    (effects 
+      (font 
+        (size 1.0 1.0)) 
+      (justify left)) 
+    (uuid "0c24c61a-5dff-5e17-9cec-0b127ebeaaf3") 
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" 
+      (at 290.83 39.37 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide))) 
+  (wire 
+    (pts 
+      (xy 290.83 49.53) 
+      (xy 290.83 52.07)) 
+    (stroke 
+      (width 0) 
+      (type default)) 
+    (uuid "194a668f-76f0-58f1-a58b-3ac4b480835d")) 
+  (global_label "ENC_A_COND" 
+    (shape passive) 
+    (at 290.83 52.07 270) 
+    (fields_autoplaced) 
+    (effects 
+      (font 
+        (size 1.0 1.0)) 
+      (justify right)) 
+    (uuid "e318c46e-fd2f-5454-9eb8-fb6c5179bf0d") 
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" 
+      (at 290.83 52.07 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide))) 
+  (symbol 
+    (lib_id "ITMS:D_Zener") 
+    (at 351.79 45.72 0) 
+    (unit 1) 
+    (in_bom yes) 
+    (on_board yes) 
+    (dnp no) 
+    (uuid "065eee85-48c4-57a5-95c1-5ed1d99a1ede") 
+    (property "Reference" "D10" 
+      (at 351.79 35.91 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Value" "5V1" 
+      (at 351.79 38.41 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Footprint" "ITMS:D_SOD-123" 
+      (at 351.79 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Datasheet" "" 
+      (at 351.79 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "MPN" "BZT52C5V1-7-F" 
+      (at 351.79 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Manufacturer" "Diodes Inc." 
+      (at 351.79 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (pin "1" 
+      (uuid "24cf5761-b856-5fc5-b909-b850b3ceec96")) 
+    (pin "2" 
+      (uuid "8da77afb-23d4-5cac-9fdf-8fa49beef62a")) 
+    (instances 
+      (project "ITMS_INTERFACE_PCB" 
+        (path "/58c9365f-ec30-52a7-98fc-0e15b15bee29/d95ba4e5-6130-5de5-8451-545398353ada" 
+          (reference "D10") 
+          (unit 1))))) 
+  (wire 
+    (pts 
+      (xy 347.98 45.72) 
+      (xy 345.44 45.72)) 
+    (stroke 
+      (width 0) 
+      (type default)) 
+    (uuid "8add2672-036b-5f46-85c5-1443be232a29")) 
+  (global_label "ENC_A_COND" 
+    (shape passive) 
+    (at 345.44 45.72 180) 
+    (fields_autoplaced) 
+    (effects 
+      (font 
+        (size 1.0 1.0)) 
+      (justify right)) 
+    (uuid "6ad1207d-ed18-5621-9f7c-40a903cfe177") 
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" 
+      (at 345.44 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide))) 
+  (wire 
+    (pts 
+      (xy 355.60 45.72) 
+      (xy 358.14 45.72)) 
+    (stroke 
+      (width 0) 
+      (type default)) 
+    (uuid "eb35795f-e5a1-500c-98c7-22fd4d2afbd8")) 
+  (global_label "GND" 
+    (shape passive) 
+    (at 358.14 45.72 0) 
+    (fields_autoplaced) 
+    (effects 
+      (font 
+        (size 1.0 1.0)) 
+      (justify left)) 
+    (uuid "cb56e906-bff8-5b91-8ced-792f60c64f14") 
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" 
+      (at 358.14 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide))) 
+  (symbol 
+    (lib_id "ITMS:R") 
+    (at 44.45 78.74 0) 
+    (unit 1) 
+    (in_bom yes) 
+    (on_board yes) 
+    (dnp no) 
+    (uuid "805b2650-f751-599c-b309-a87096f2a3ed") 
+    (property "Reference" "R21" 
+      (at 44.45 68.93 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Value" "100k" 
+      (at 44.45 71.43 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Footprint" "ITMS:R_0805_2012Metric" 
+      (at 44.45 78.74 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Datasheet" "" 
+      (at 44.45 78.74 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "MPN" "RC0805FR-07100KL" 
+      (at 44.45 78.74 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Manufacturer" "Yageo" 
+      (at 44.45 78.74 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (pin "1" 
+      (uuid "91e6c86e-8fb0-5ce4-a967-335d64147fa0")) 
+    (pin "2" 
+      (uuid "0cb4d7fb-f9c0-5a66-b9e9-b84a40ba534e")) 
+    (instances 
+      (project "ITMS_INTERFACE_PCB" 
+        (path "/58c9365f-ec30-52a7-98fc-0e15b15bee29/d95ba4e5-6130-5de5-8451-545398353ada" 
+          (reference "R21") 
+          (unit 1))))) 
+  (wire 
+    (pts 
+      (xy 44.45 74.93) 
+      (xy 44.45 72.39)) 
+    (stroke 
+      (width 0) 
+      (type default)) 
+    (uuid "3138f1db-7bf3-558b-9026-59feec580929")) 
+  (global_label "ENC_A_COND" 
+    (shape passive) 
+    (at 44.45 72.39 90) 
+    (fields_autoplaced) 
+    (effects 
+      (font 
+        (size 1.0 1.0)) 
+      (justify left)) 
+    (uuid "abccbad8-85a0-5737-8cab-42a7513633b1") 
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" 
+      (at 44.45 72.39 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide))) 
+  (wire 
+    (pts 
+      (xy 44.45 82.55) 
+      (xy 44.45 85.09)) 
+    (stroke 
+      (width 0) 
+      (type default)) 
+    (uuid "ae2cd66b-ae26-5e24-8142-a93e3714ac6a")) 
+  (global_label "GND" 
+    (shape passive) 
+    (at 44.45 85.09 270) 
+    (fields_autoplaced) 
+    (effects 
+      (font 
+        (size 1.0 1.0)) 
+      (justify right)) 
+    (uuid "37648ec3-0fc2-5e11-87c1-b910b696effa") 
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" 
+      (at 44.45 85.09 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide))) 
+  (symbol 
+    (lib_id "ITMS:C") 
+    (at 104.14 78.74 0) 
+    (unit 1) 
+    (in_bom yes) 
+    (on_board yes) 
+    (dnp no) 
+    (uuid "f2afe0fa-3164-52b1-af4b-e3e5f0a96e7d") 
+    (property "Reference" "C16" 
+      (at 104.14 68.93 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Value" "100pF" 
+      (at 104.14 71.43 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Footprint" "ITMS:C_0805_2012Metric" 
+      (at 104.14 78.74 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Datasheet" "" 
+      (at 104.14 78.74 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "MPN" "CL21C101JBANNNC" 
+      (at 104.14 78.74 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Manufacturer" "Samsung" 
+      (at 104.14 78.74 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (pin "1" 
+      (uuid "61fdf483-b7e8-5111-b46b-aacb2c677a15")) 
+    (pin "2" 
+      (uuid "d892e16b-e0ea-5e21-ae6f-301c2e778931")) 
+    (instances 
+      (project "ITMS_INTERFACE_PCB" 
+        (path "/58c9365f-ec30-52a7-98fc-0e15b15bee29/d95ba4e5-6130-5de5-8451-545398353ada" 
+          (reference "C16") 
+          (unit 1))))) 
+  (wire 
+    (pts 
+      (xy 104.14 74.93) 
+      (xy 104.14 72.39)) 
+    (stroke 
+      (width 0) 
+      (type default)) 
+    (uuid "38a369f7-77c8-5631-bf7a-fcbe6d0567dc")) 
+  (global_label "ENC_A_COND" 
+    (shape passive) 
+    (at 104.14 72.39 90) 
+    (fields_autoplaced) 
+    (effects 
+      (font 
+        (size 1.0 1.0)) 
+      (justify left)) 
+    (uuid "29a8712f-b176-5b34-a72c-188a1b5f4080") 
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" 
+      (at 104.14 72.39 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide))) 
+  (wire 
+    (pts 
+      (xy 104.14 82.55) 
+      (xy 104.14 85.09)) 
+    (stroke 
+      (width 0) 
+      (type default)) 
+    (uuid "5044b2ac-1bb9-51da-8b0f-9ba00e09e3a2")) 
+  (global_label "GND" 
+    (shape passive) 
+    (at 104.14 85.09 270) 
+    (fields_autoplaced) 
+    (effects 
+      (font 
+        (size 1.0 1.0)) 
+      (justify right)) 
+    (uuid "4e19d222-bbde-55ec-8bb1-0cea1e8712ff") 
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" 
+      (at 104.14 85.09 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide))) 
+  (symbol 
+    (lib_id "ITMS:R") 
+    (at 162.56 78.74 0) 
+    (unit 1) 
+    (in_bom yes) 
+    (on_board yes) 
+    (dnp no) 
+    (uuid "2c741ad0-3e72-59b2-9395-7c629587461c") 
+    (property "Reference" "R23" 
+      (at 162.56 68.93 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Value" "4.7k" 
+      (at 162.56 71.43 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Footprint" "ITMS:R_0805_2012Metric" 
+      (at 162.56 78.74 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Datasheet" "" 
+      (at 162.56 78.74 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "MPN" "RC0805FR-074K7L" 
+      (at 162.56 78.74 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Manufacturer" "Yageo" 
+      (at 162.56 78.74 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (pin "1" 
+      (uuid "4a45604e-f5c4-57df-bf99-62b358f7acb7")) 
+    (pin "2" 
+      (uuid "27b96d95-02a2-5976-a03e-7f8e3a0d2abd")) 
+    (instances 
+      (project "ITMS_INTERFACE_PCB" 
+        (path "/58c9365f-ec30-52a7-98fc-0e15b15bee29/d95ba4e5-6130-5de5-8451-545398353ada" 
+          (reference "R23") 
+          (unit 1))))) 
+  (wire 
+    (pts 
+      (xy 162.56 74.93) 
+      (xy 162.56 72.39)) 
+    (stroke 
+      (width 0) 
+      (type default)) 
+    (uuid "a42e5f57-1099-5ed2-83dc-185dc1db261d")) 
+  (global_label "ENC_A_PU" 
+    (shape passive) 
+    (at 162.56 72.39 90) 
+    (fields_autoplaced) 
+    (effects 
+      (font 
+        (size 1.0 1.0)) 
+      (justify left)) 
+    (uuid "fdd2332c-3509-5a84-888e-04329a2dc8fe") 
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" 
+      (at 162.56 72.39 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide))) 
+  (wire 
+    (pts 
+      (xy 162.56 82.55) 
+      (xy 162.56 85.09)) 
+    (stroke 
+      (width 0) 
+      (type default)) 
+    (uuid "39b22eae-6b98-52a0-bbc7-3f019a278d73")) 
+  (global_label "+5V" 
+    (shape passive) 
+    (at 162.56 85.09 270) 
+    (fields_autoplaced) 
+    (effects 
+      (font 
+        (size 1.0 1.0)) 
+      (justify right)) 
+    (uuid "81ac1531-948a-5a3b-8852-ebbf28df8a21") 
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" 
+      (at 162.56 85.09 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide))) 
+  (symbol 
+    (lib_id "ITMS:Conn_01x02") 
+    (at 224.79 78.74 0) 
+    (unit 1) 
+    (in_bom yes) 
+    (on_board yes) 
+    (dnp no) 
+    (uuid "e122e468-0eb2-54b6-998c-8529cdd4376b") 
+    (property "Reference" "JP2" 
+      (at 224.79 68.93 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Value" "PULLUP A" 
+      (at 224.79 71.43 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Footprint" "ITMS:PinHeader_1x02_P2.54mm_Vertical" 
+      (at 224.79 78.74 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Datasheet" "" 
+      (at 224.79 78.74 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "MPN" "61300211121" 
+      (at 224.79 78.74 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Manufacturer" "Wurth Elektronik" 
+      (at 224.79 78.74 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (pin "1" 
+      (uuid "9c955ec1-6a92-5655-81cf-311562fc3261")) 
+    (pin "2" 
+      (uuid "20b3c2f6-9cd4-54ba-a46c-813e1a613d83")) 
+    (instances 
+      (project "ITMS_INTERFACE_PCB" 
+        (path "/58c9365f-ec30-52a7-98fc-0e15b15bee29/d95ba4e5-6130-5de5-8451-545398353ada" 
+          (reference "JP2") 
+          (unit 1))))) 
+  (wire 
+    (pts 
+      (xy 219.71 78.74) 
+      (xy 217.17 78.74)) 
+    (stroke 
+      (width 0) 
+      (type default)) 
+    (uuid "53901225-c952-59a1-a23a-e046f456be0c")) 
+  (global_label "ENC_A_IN" 
+    (shape passive) 
+    (at 217.17 78.74 180) 
+    (fields_autoplaced) 
+    (effects 
+      (font 
+        (size 1.0 1.0)) 
+      (justify right)) 
+    (uuid "c8bd00a9-d59e-5f26-814b-2a7ab86bf56e") 
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" 
+      (at 217.17 78.74 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide))) 
+  (wire 
+    (pts 
+      (xy 219.71 81.28) 
+      (xy 217.17 81.28)) 
+    (stroke 
+      (width 0) 
+      (type default)) 
+    (uuid "8f3cfd81-ef47-5079-8334-0a155690bedb")) 
+  (global_label "ENC_A_PU" 
+    (shape passive) 
+    (at 217.17 81.28 180) 
+    (fields_autoplaced) 
+    (effects 
+      (font 
+        (size 1.0 1.0)) 
+      (justify right)) 
+    (uuid "421a172d-58c6-5181-b224-ea75d3f4fd02") 
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" 
+      (at 217.17 81.28 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide))) 
+  (symbol 
+    (lib_id "ITMS:D_TVS") 
+    (at 284.48 78.74 0) 
+    (unit 1) 
+    (in_bom yes) 
+    (on_board yes) 
+    (dnp no) 
+    (uuid "8cdd5406-8884-5a58-95d3-114f9ad31d00") 
+    (property "Reference" "D9" 
+      (at 284.48 68.93 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Value" "SMAJ28A" 
+      (at 284.48 71.43 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Footprint" "ITMS:D_SMA" 
+      (at 284.48 78.74 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Datasheet" "" 
+      (at 284.48 78.74 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "MPN" "SMAJ28A" 
+      (at 284.48 78.74 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Manufacturer" "Littelfuse" 
+      (at 284.48 78.74 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (pin "1" 
+      (uuid "bd25e1ec-b211-5436-905c-e4047f8fb16b")) 
+    (pin "2" 
+      (uuid "a0d364cb-30df-5745-af5b-d4b5497688c0")) 
+    (instances 
+      (project "ITMS_INTERFACE_PCB" 
+        (path "/58c9365f-ec30-52a7-98fc-0e15b15bee29/d95ba4e5-6130-5de5-8451-545398353ada" 
+          (reference "D9") 
+          (unit 1))))) 
+  (wire 
+    (pts 
+      (xy 280.67 78.74) 
+      (xy 278.13 78.74)) 
+    (stroke 
+      (width 0) 
+      (type default)) 
+    (uuid "8cc0a8a7-d2a7-5115-825c-5c7d83a2d6b8")) 
+  (global_label "ENC_B_IN" 
+    (shape passive) 
+    (at 278.13 78.74 180) 
+    (fields_autoplaced) 
+    (effects 
+      (font 
+        (size 1.0 1.0)) 
+      (justify right)) 
+    (uuid "a4970c92-a188-5b70-8a1f-011f93891a3e") 
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" 
+      (at 278.13 78.74 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide))) 
+  (wire 
+    (pts 
+      (xy 288.29 78.74) 
+      (xy 290.83 78.74)) 
+    (stroke 
+      (width 0) 
+      (type default)) 
+    (uuid "c86f7139-2b75-5ede-8ac6-b984183b74c3")) 
+  (global_label "GND" 
+    (shape passive) 
+    (at 290.83 78.74 0) 
+    (fields_autoplaced) 
+    (effects 
+      (font 
+        (size 1.0 1.0)) 
+      (justify left)) 
+    (uuid "84921c5d-ff79-56a9-92ba-ea2ca38eb59b") 
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" 
+      (at 290.83 78.74 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide))) 
+  (symbol 
+    (lib_id "ITMS:R") 
+    (at 345.44 78.74 0) 
+    (unit 1) 
+    (in_bom yes) 
+    (on_board yes) 
+    (dnp no) 
+    (uuid "47a5314d-587d-56fa-b4ab-07d1066c8f24") 
+    (property "Reference" "R20" 
+      (at 345.44 68.93 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Value" "4.7k" 
+      (at 345.44 71.43 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Footprint" "ITMS:R_0805_2012Metric" 
+      (at 345.44 78.74 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Datasheet" "" 
+      (at 345.44 78.74 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "MPN" "RC0805FR-074K7L" 
+      (at 345.44 78.74 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Manufacturer" "Yageo" 
+      (at 345.44 78.74 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (pin "1" 
+      (uuid "c284e61d-9c4e-5bf8-9661-604cc3c0a25c")) 
+    (pin "2" 
+      (uuid "096aafc7-a445-57b4-b353-17228c510791")) 
+    (instances 
+      (project "ITMS_INTERFACE_PCB" 
+        (path "/58c9365f-ec30-52a7-98fc-0e15b15bee29/d95ba4e5-6130-5de5-8451-545398353ada" 
+          (reference "R20") 
+          (unit 1))))) 
+  (wire 
+    (pts 
+      (xy 345.44 74.93) 
+      (xy 345.44 72.39)) 
+    (stroke 
+      (width 0) 
+      (type default)) 
+    (uuid "0bea3982-3b61-54c5-b49d-9cc3340a30df")) 
+  (global_label "ENC_B_IN" 
+    (shape passive) 
+    (at 345.44 72.39 90) 
+    (fields_autoplaced) 
+    (effects 
+      (font 
+        (size 1.0 1.0)) 
+      (justify left)) 
+    (uuid "7ae1acdd-b661-50a4-9b17-bd4e78caa2a5") 
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" 
+      (at 345.44 72.39 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide))) 
+  (wire 
+    (pts 
+      (xy 345.44 82.55) 
+      (xy 345.44 85.09)) 
+    (stroke 
+      (width 0) 
+      (type default)) 
+    (uuid "1e1f1bf8-6516-5b09-914c-9e2680a19175")) 
+  (global_label "ENC_B_COND" 
+    (shape passive) 
+    (at 345.44 85.09 270) 
+    (fields_autoplaced) 
+    (effects 
+      (font 
+        (size 1.0 1.0)) 
+      (justify right)) 
+    (uuid "dc78bee4-8485-5c80-b563-959be32810e4") 
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" 
+      (at 345.44 85.09 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide))) 
+  (symbol 
+    (lib_id "ITMS:D_Zener") 
+    (at 45.72 110.49 0) 
+    (unit 1) 
+    (in_bom yes) 
+    (on_board yes) 
+    (dnp no) 
+    (uuid "17bf8114-591a-5291-949b-1066575d2d73") 
+    (property "Reference" "D11" 
+      (at 45.72 100.68 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Value" "5V1" 
+      (at 45.72 103.18 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Footprint" "ITMS:D_SOD-123" 
+      (at 45.72 110.49 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Datasheet" "" 
+      (at 45.72 110.49 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "MPN" "BZT52C5V1-7-F" 
+      (at 45.72 110.49 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Manufacturer" "Diodes Inc." 
+      (at 45.72 110.49 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (pin "1" 
+      (uuid "cb06cf65-f92b-504a-9bc7-e3cc9f5f487c")) 
+    (pin "2" 
+      (uuid "b1ce255b-1a2d-5c9d-8c86-9bb73c1d031e")) 
+    (instances 
+      (project "ITMS_INTERFACE_PCB" 
+        (path "/58c9365f-ec30-52a7-98fc-0e15b15bee29/d95ba4e5-6130-5de5-8451-545398353ada" 
+          (reference "D11") 
+          (unit 1))))) 
+  (wire 
+    (pts 
+      (xy 41.91 110.49) 
+      (xy 39.37 110.49)) 
+    (stroke 
+      (width 0) 
+      (type default)) 
+    (uuid "60c0c6f3-08fa-5921-ae76-daa074000e41")) 
+  (global_label "ENC_B_COND" 
+    (shape passive) 
+    (at 39.37 110.49 180) 
+    (fields_autoplaced) 
+    (effects 
+      (font 
+        (size 1.0 1.0)) 
+      (justify right)) 
+    (uuid "8146efa3-34d1-5a15-9f93-baf3a5a6fe4d") 
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" 
+      (at 39.37 110.49 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide))) 
+  (wire 
+    (pts 
+      (xy 49.53 110.49) 
+      (xy 52.07 110.49)) 
+    (stroke 
+      (width 0) 
+      (type default)) 
+    (uuid "12368bb0-6dc5-569c-bd43-67ead079f23e")) 
+  (global_label "GND" 
+    (shape passive) 
+    (at 52.07 110.49 0) 
+    (fields_autoplaced) 
+    (effects 
+      (font 
+        (size 1.0 1.0)) 
+      (justify left)) 
+    (uuid "f610ab4d-700d-56a5-95f7-efa1a8e64e45") 
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" 
+      (at 52.07 110.49 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide))) 
+  (symbol 
+    (lib_id "ITMS:R") 
+    (at 106.68 110.49 0) 
+    (unit 1) 
+    (in_bom yes) 
+    (on_board yes) 
+    (dnp no) 
+    (uuid "ea77377f-d207-545b-92f2-0dffba0bb9ab") 
+    (property "Reference" "R22" 
+      (at 106.68 100.68 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Value" "100k" 
+      (at 106.68 103.18 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Footprint" "ITMS:R_0805_2012Metric" 
+      (at 106.68 110.49 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Datasheet" "" 
+      (at 106.68 110.49 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "MPN" "RC0805FR-07100KL" 
+      (at 106.68 110.49 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Manufacturer" "Yageo" 
+      (at 106.68 110.49 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (pin "1" 
+      (uuid "ffcbf6b5-89a8-545a-b7c7-1a29f7193dd1")) 
+    (pin "2" 
+      (uuid "2a805393-564f-5d11-b983-abf7f3f2a49c")) 
+    (instances 
+      (project "ITMS_INTERFACE_PCB" 
+        (path "/58c9365f-ec30-52a7-98fc-0e15b15bee29/d95ba4e5-6130-5de5-8451-545398353ada" 
+          (reference "R22") 
+          (unit 1))))) 
+  (wire 
+    (pts 
+      (xy 106.68 106.68) 
+      (xy 106.68 104.14)) 
+    (stroke 
+      (width 0) 
+      (type default)) 
+    (uuid "f59b12c7-5aee-59cc-8ae6-4be431579bec")) 
+  (global_label "ENC_B_COND" 
+    (shape passive) 
+    (at 106.68 104.14 90) 
+    (fields_autoplaced) 
+    (effects 
+      (font 
+        (size 1.0 1.0)) 
+      (justify left)) 
+    (uuid "e657b154-638c-55cd-93d4-077d30668447") 
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" 
+      (at 106.68 104.14 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide))) 
+  (wire 
+    (pts 
+      (xy 106.68 114.30) 
+      (xy 106.68 116.84)) 
+    (stroke 
+      (width 0) 
+      (type default)) 
+    (uuid "3ae6936e-29e0-5b53-b678-bc52912f2f60")) 
+  (global_label "GND" 
+    (shape passive) 
+    (at 106.68 116.84 270) 
+    (fields_autoplaced) 
+    (effects 
+      (font 
+        (size 1.0 1.0)) 
+      (justify right)) 
+    (uuid "93388e94-5a75-5461-aa06-b0af674af7c3") 
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" 
+      (at 106.68 116.84 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide))) 
+  (symbol 
+    (lib_id "ITMS:C") 
+    (at 165.10 110.49 0) 
+    (unit 1) 
+    (in_bom yes) 
+    (on_board yes) 
+    (dnp no) 
+    (uuid "a8d8978a-6f36-5d30-832e-e9a94c288393") 
+    (property "Reference" "C17" 
+      (at 165.10 100.68 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Value" "100pF" 
+      (at 165.10 103.18 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Footprint" "ITMS:C_0805_2012Metric" 
+      (at 165.10 110.49 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Datasheet" "" 
+      (at 165.10 110.49 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "MPN" "CL21C101JBANNNC" 
+      (at 165.10 110.49 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Manufacturer" "Samsung" 
+      (at 165.10 110.49 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (pin "1" 
+      (uuid "aa179811-94f7-5197-b8ac-edad61049204")) 
+    (pin "2" 
+      (uuid "6cddd360-2a48-588a-b7ed-c985a04b3281")) 
+    (instances 
+      (project "ITMS_INTERFACE_PCB" 
+        (path "/58c9365f-ec30-52a7-98fc-0e15b15bee29/d95ba4e5-6130-5de5-8451-545398353ada" 
+          (reference "C17") 
+          (unit 1))))) 
+  (wire 
+    (pts 
+      (xy 165.10 106.68) 
+      (xy 165.10 104.14)) 
+    (stroke 
+      (width 0) 
+      (type default)) 
+    (uuid "c72c10fe-6178-5690-bd8b-a1b283fb2eda")) 
+  (global_label "ENC_B_COND" 
+    (shape passive) 
+    (at 165.10 104.14 90) 
+    (fields_autoplaced) 
+    (effects 
+      (font 
+        (size 1.0 1.0)) 
+      (justify left)) 
+    (uuid "26db4336-2491-571e-85cf-b7da910079c6") 
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" 
+      (at 165.10 104.14 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide))) 
+  (wire 
+    (pts 
+      (xy 165.10 114.30) 
+      (xy 165.10 116.84)) 
+    (stroke 
+      (width 0) 
+      (type default)) 
+    (uuid "2e46192a-5028-588e-b005-d15b8df28bcc")) 
+  (global_label "GND" 
+    (shape passive) 
+    (at 165.10 116.84 270) 
+    (fields_autoplaced) 
+    (effects 
+      (font 
+        (size 1.0 1.0)) 
+      (justify right)) 
+    (uuid "94c57327-d39a-5c1c-9948-92048b818e4a") 
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" 
+      (at 165.10 116.84 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide))) 
+  (symbol 
+    (lib_id "ITMS:R") 
+    (at 224.79 110.49 0) 
+    (unit 1) 
+    (in_bom yes) 
+    (on_board yes) 
+    (dnp no) 
+    (uuid "38a6c651-99c8-5ae1-8802-ed2e74336525") 
+    (property "Reference" "R24" 
+      (at 224.79 100.68 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Value" "4.7k" 
+      (at 224.79 103.18 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Footprint" "ITMS:R_0805_2012Metric" 
+      (at 224.79 110.49 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Datasheet" "" 
+      (at 224.79 110.49 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "MPN" "RC0805FR-074K7L" 
+      (at 224.79 110.49 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Manufacturer" "Yageo" 
+      (at 224.79 110.49 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (pin "1" 
+      (uuid "6c782389-8662-5fca-ad2e-e00628fb7eb0")) 
+    (pin "2" 
+      (uuid "2f5e1098-f544-5aae-b158-633e17b506ad")) 
+    (instances 
+      (project "ITMS_INTERFACE_PCB" 
+        (path "/58c9365f-ec30-52a7-98fc-0e15b15bee29/d95ba4e5-6130-5de5-8451-545398353ada" 
+          (reference "R24") 
+          (unit 1))))) 
+  (wire 
+    (pts 
+      (xy 224.79 106.68) 
+      (xy 224.79 104.14)) 
+    (stroke 
+      (width 0) 
+      (type default)) 
+    (uuid "3a9eefc4-7e28-52d6-bed0-f1242a2f5026")) 
+  (global_label "ENC_B_PU" 
+    (shape passive) 
+    (at 224.79 104.14 90) 
+    (fields_autoplaced) 
+    (effects 
+      (font 
+        (size 1.0 1.0)) 
+      (justify left)) 
+    (uuid "f9ce5ed9-00d8-5d51-813e-4f0c6e9e0ab8") 
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" 
+      (at 224.79 104.14 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide))) 
+  (wire 
+    (pts 
+      (xy 224.79 114.30) 
+      (xy 224.79 116.84)) 
+    (stroke 
+      (width 0) 
+      (type default)) 
+    (uuid "b9a3cd64-ccfe-51e5-866e-5878cc8f9964")) 
+  (global_label "+5V" 
+    (shape passive) 
+    (at 224.79 116.84 270) 
+    (fields_autoplaced) 
+    (effects 
+      (font 
+        (size 1.0 1.0)) 
+      (justify right)) 
+    (uuid "90b4e0e8-9cf6-5c38-a510-3a0ae96dd439") 
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" 
+      (at 224.79 116.84 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide))) 
+  (symbol 
+    (lib_id "ITMS:Conn_01x02") 
+    (at 285.75 110.49 0) 
+    (unit 1) 
+    (in_bom yes) 
+    (on_board yes) 
+    (dnp no) 
+    (uuid "ce38f0ef-c280-5f26-8538-b7cf3a6b412a") 
+    (property "Reference" "JP3" 
+      (at 285.75 100.68 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Value" "PULLUP B" 
+      (at 285.75 103.18 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Footprint" "ITMS:PinHeader_1x02_P2.54mm_Vertical" 
+      (at 285.75 110.49 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Datasheet" "" 
+      (at 285.75 110.49 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "MPN" "61300211121" 
+      (at 285.75 110.49 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Manufacturer" "Wurth Elektronik" 
+      (at 285.75 110.49 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (pin "1" 
+      (uuid "e69e80f1-7fd5-5741-925e-55fc224ab3d5")) 
+    (pin "2" 
+      (uuid "b9e2fb7b-132e-5c9f-8c0d-81b73a50492a")) 
+    (instances 
+      (project "ITMS_INTERFACE_PCB" 
+        (path "/58c9365f-ec30-52a7-98fc-0e15b15bee29/d95ba4e5-6130-5de5-8451-545398353ada" 
+          (reference "JP3") 
+          (unit 1))))) 
+  (wire 
+    (pts 
+      (xy 280.67 110.49) 
+      (xy 278.13 110.49)) 
+    (stroke 
+      (width 0) 
+      (type default)) 
+    (uuid "b2d086e5-011b-59d5-971f-1719b72f38e8")) 
+  (global_label "ENC_B_IN" 
+    (shape passive) 
+    (at 278.13 110.49 180) 
+    (fields_autoplaced) 
+    (effects 
+      (font 
+        (size 1.0 1.0)) 
+      (justify right)) 
+    (uuid "229fe3e5-ade0-553c-82be-c332e3ab2267") 
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" 
+      (at 278.13 110.49 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide))) 
+  (wire 
+    (pts 
+      (xy 280.67 113.03) 
+      (xy 278.13 113.03)) 
+    (stroke 
+      (width 0) 
+      (type default)) 
+    (uuid "898311d5-083e-53ab-b4c0-213ac856cf0f")) 
+  (global_label "ENC_B_PU" 
+    (shape passive) 
+    (at 278.13 113.03 180) 
+    (fields_autoplaced) 
+    (effects 
+      (font 
+        (size 1.0 1.0)) 
+      (justify right)) 
+    (uuid "3e27e54a-7020-5883-ba6a-9573f8c33b5d") 
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" 
+      (at 278.13 113.03 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide))) 
+  (symbol 
+    (lib_id "ITMS:TestPoint") 
+    (at 345.44 110.49 0) 
+    (unit 1) 
+    (in_bom no) 
+    (on_board yes) 
+    (dnp no) 
+    (uuid "2ef666f5-4ed6-5678-80a2-64116e8f027d") 
+    (property "Reference" "TP10" 
+      (at 345.44 100.68 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Value" "ENC_A_COND" 
+      (at 345.44 103.18 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Footprint" "ITMS:TestPoint_Pad_D1.5mm" 
+      (at 345.44 110.49 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Datasheet" "" 
+      (at 345.44 110.49 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "MPN" "" 
+      (at 345.44 110.49 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Manufacturer" "" 
+      (at 345.44 110.49 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (pin "1" 
+      (uuid "7e20f1c9-267f-5b38-a49b-53deb3f9346a")) 
+    (instances 
+      (project "ITMS_INTERFACE_PCB" 
+        (path "/58c9365f-ec30-52a7-98fc-0e15b15bee29/d95ba4e5-6130-5de5-8451-545398353ada" 
+          (reference "TP10") 
+          (unit 1))))) 
+  (wire 
+    (pts 
+      (xy 345.44 110.49) 
+      (xy 345.44 113.03)) 
+    (stroke 
+      (width 0) 
+      (type default)) 
+    (uuid "e3ed43db-83e8-5ef1-8a0c-35d24306ca2a")) 
+  (global_label "ENC_A_COND" 
+    (shape passive) 
+    (at 345.44 113.03 270) 
+    (fields_autoplaced) 
+    (effects 
+      (font 
+        (size 1.0 1.0)) 
+      (justify right)) 
+    (uuid "25354434-6190-5fed-80a7-363342868c61") 
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" 
+      (at 345.44 113.03 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide))) 
+  (symbol 
+    (lib_id "ITMS:TestPoint") 
+    (at 44.45 142.24 0) 
+    (unit 1) 
+    (in_bom no) 
+    (on_board yes) 
+    (dnp no) 
+    (uuid "0922f0b7-88c5-56da-9fc1-ceeaaffea799") 
+    (property "Reference" "TP11" 
+      (at 44.45 132.43 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Value" "ENC_B_COND" 
+      (at 44.45 134.93 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Footprint" "ITMS:TestPoint_Pad_D1.5mm" 
+      (at 44.45 142.24 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Datasheet" "" 
+      (at 44.45 142.24 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "MPN" "" 
+      (at 44.45 142.24 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Manufacturer" "" 
+      (at 44.45 142.24 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (pin "1" 
+      (uuid "6253a634-13e4-5336-b506-771190cccb2c")) 
+    (instances 
+      (project "ITMS_INTERFACE_PCB" 
+        (path "/58c9365f-ec30-52a7-98fc-0e15b15bee29/d95ba4e5-6130-5de5-8451-545398353ada" 
+          (reference "TP11") 
+          (unit 1))))) 
+  (wire 
+    (pts 
+      (xy 44.45 142.24) 
+      (xy 44.45 144.78)) 
+    (stroke 
+      (width 0) 
+      (type default)) 
+    (uuid "e5d0f9ba-a731-5a58-af35-efb5f49d18e1")) 
+  (global_label "ENC_B_COND" 
+    (shape passive) 
+    (at 44.45 144.78 270) 
+    (fields_autoplaced) 
+    (effects 
+      (font 
+        (size 1.0 1.0)) 
+      (justify right)) 
+    (uuid "2f1a6250-d610-5939-8777-2895524d0e0c") 
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" 
+      (at 44.45 144.78 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide))) 
+  (text "D. Quadrature encoder" 
+    (at 15 18 0) 
+    (effects 
+      (font 
+        (size 3 3)) 
+      (justify left)) 
+    (uuid "fa179792-03bc-51f2-9572-113c524dc346")))

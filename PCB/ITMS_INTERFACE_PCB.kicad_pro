@@ -1,0 +1,182 @@
+{
+  "meta": {
+    "filename": "ITMS_INTERFACE_PCB.kicad_pro",
+    "version": 1
+  },
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.15,
+        "min_track_width": 0.2,
+        "min_via_diameter": 0.6,
+        "min_through_hole_diameter": 0.3,
+        "min_copper_edge_clearance": 0.5,
+        "min_via_annular_width": 0.13,
+        "min_hole_clearance": 0.25,
+        "min_hole_to_hole": 0.25
+      },
+      "track_widths": [
+        0.0,
+        0.25,
+        0.6,
+        1.2
+      ],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        }
+      ]
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "track_width": 0.25,
+        "clearance": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "bus_width": 12,
+        "wire_width": 6,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "HighCurrent",
+        "track_width": 1.2,
+        "clearance": 0.2,
+        "via_diameter": 1.2,
+        "via_drill": 0.6,
+        "bus_width": 12,
+        "wire_width": 6,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "Supply",
+        "track_width": 0.6,
+        "clearance": 0.2,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "bus_width": 12,
+        "wire_width": 6,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      }
+    ],
+    "meta": {
+      "version": 3
+    },
+    "netclass_patterns": [
+      {
+        "netclass": "HighCurrent",
+        "pattern": "VIN_RAW"
+      },
+      {
+        "netclass": "HighCurrent",
+        "pattern": "VIN_F"
+      },
+      {
+        "netclass": "HighCurrent",
+        "pattern": "VPROT"
+      },
+      {
+        "netclass": "HighCurrent",
+        "pattern": "SW"
+      },
+      {
+        "netclass": "HighCurrent",
+        "pattern": "+5V"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "+3V3"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "ENC_SUP"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "ENC_VCC"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "SENS_SUP"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "SENS_VCC"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "STM_5V_F"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "STM_5V"
+      }
+    ]
+  },
+  "sheets": [
+    [
+      "58c9365f-ec30-52a7-98fc-0e15b15bee29",
+      ""
+    ],
+    [
+      "9b6f0ff7-f8d1-5e81-a1b3-897cd1295eab",
+      "F. Power management"
+    ],
+    [
+      "5436f665-08a4-50e9-8604-2852932c913e",
+      "G. Input protection"
+    ],
+    [
+      "bdffe5bf-168a-591b-9e3f-d37f4d4e7d88",
+      "A. PYNQ-Z2 interface"
+    ],
+    [
+      "5a8d4866-4a48-5e81-91bd-a031f875436b",
+      "B. STM32 interface"
+    ],
+    [
+      "720da93e-ea9d-593f-87d4-0b14a06ab07e",
+      "C. UART and level buffering"
+    ],
+    [
+      "d95ba4e5-6130-5de5-8451-545398353ada",
+      "D. Quadrature encoder"
+    ],
+    [
+      "a9028dbf-df57-5011-817e-c05489fb551b",
+      "E. Contactless sensor interfaces"
+    ],
+    [
+      "a13f2c61-8db8-562a-a70f-6b43208c3bb4",
+      "H. Debug and programming"
+    ],
+    [
+      "e363c55b-3982-5b50-af49-6ba69ed68a39",
+      "I. Mechanical mounting"
+    ]
+  ]
+}

@@ -1,0 +1,238 @@
+(kicad_sch 
+  (version 20230121) 
+  (generator eeschema) 
+  (uuid "e363c55b-3982-5b50-af49-6ba69ed68a39") 
+  (paper "A3") 
+  (title_block 
+    (title "ITMS Interface PCB - I. Mechanical mounting") 
+    (rev "A-prototype") 
+    (company "Indigenous ITMS")) 
+  (lib_symbols 
+    (symbol "ITMS:MountingHole" 
+      (pin_names 
+        (offset 1.016)) 
+      (in_bom yes) 
+      (on_board yes) 
+      (property "Reference" "H" 
+        (at 0 5.08 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)))) 
+      (property "Value" "MountingHole" 
+        (at 0 3.175 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)))) 
+      (property "Footprint" "" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "Datasheet" "~" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_keywords" "mounting hole" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_description" "Mounting Hole without connection" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (property "ki_fp_filters" "MountingHole*" 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)) hide)) 
+      (symbol "MountingHole_0_1" 
+        (circle 
+          (center 0 0) 
+          (radius 1.27) 
+          (stroke 
+            (width 1.27) 
+            (type default)) 
+          (fill 
+            (type none)))))) 
+  (symbol 
+    (lib_id "ITMS:MountingHole") 
+    (at 44.45 45.72 0) 
+    (unit 1) 
+    (in_bom no) 
+    (on_board yes) 
+    (dnp no) 
+    (uuid "9d9fe0a5-1df0-571d-8b75-f4c17b7be53e") 
+    (property "Reference" "H1" 
+      (at 44.45 35.91 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Value" "M3" 
+      (at 44.45 38.41 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Footprint" "ITMS:MountingHole_3.2mm_M3" 
+      (at 44.45 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Datasheet" "" 
+      (at 44.45 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "MPN" "" 
+      (at 44.45 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Manufacturer" "" 
+      (at 44.45 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (instances 
+      (project "ITMS_INTERFACE_PCB" 
+        (path "/58c9365f-ec30-52a7-98fc-0e15b15bee29/e363c55b-3982-5b50-af49-6ba69ed68a39" 
+          (reference "H1") 
+          (unit 1))))) 
+  (symbol 
+    (lib_id "ITMS:MountingHole") 
+    (at 104.14 45.72 0) 
+    (unit 1) 
+    (in_bom no) 
+    (on_board yes) 
+    (dnp no) 
+    (uuid "21ff6324-4399-5ba1-8eef-bbc064ff77d2") 
+    (property "Reference" "H2" 
+      (at 104.14 35.91 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Value" "M3" 
+      (at 104.14 38.41 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Footprint" "ITMS:MountingHole_3.2mm_M3" 
+      (at 104.14 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Datasheet" "" 
+      (at 104.14 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "MPN" "" 
+      (at 104.14 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Manufacturer" "" 
+      (at 104.14 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (instances 
+      (project "ITMS_INTERFACE_PCB" 
+        (path "/58c9365f-ec30-52a7-98fc-0e15b15bee29/e363c55b-3982-5b50-af49-6ba69ed68a39" 
+          (reference "H2") 
+          (unit 1))))) 
+  (symbol 
+    (lib_id "ITMS:MountingHole") 
+    (at 162.56 45.72 0) 
+    (unit 1) 
+    (in_bom no) 
+    (on_board yes) 
+    (dnp no) 
+    (uuid "8ad59ef2-c92b-50fa-a5c2-c1fd23e9671f") 
+    (property "Reference" "H3" 
+      (at 162.56 35.91 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Value" "M3" 
+      (at 162.56 38.41 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Footprint" "ITMS:MountingHole_3.2mm_M3" 
+      (at 162.56 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Datasheet" "" 
+      (at 162.56 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "MPN" "" 
+      (at 162.56 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Manufacturer" "" 
+      (at 162.56 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (instances 
+      (project "ITMS_INTERFACE_PCB" 
+        (path "/58c9365f-ec30-52a7-98fc-0e15b15bee29/e363c55b-3982-5b50-af49-6ba69ed68a39" 
+          (reference "H3") 
+          (unit 1))))) 
+  (symbol 
+    (lib_id "ITMS:MountingHole") 
+    (at 222.25 45.72 0) 
+    (unit 1) 
+    (in_bom no) 
+    (on_board yes) 
+    (dnp no) 
+    (uuid "ae49bc7c-999c-58fc-a41a-cae785fe089d") 
+    (property "Reference" "H4" 
+      (at 222.25 35.91 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Value" "M3" 
+      (at 222.25 38.41 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)))) 
+    (property "Footprint" "ITMS:MountingHole_3.2mm_M3" 
+      (at 222.25 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Datasheet" "" 
+      (at 222.25 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "MPN" "" 
+      (at 222.25 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (property "Manufacturer" "" 
+      (at 222.25 45.72 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)) hide)) 
+    (instances 
+      (project "ITMS_INTERFACE_PCB" 
+        (path "/58c9365f-ec30-52a7-98fc-0e15b15bee29/e363c55b-3982-5b50-af49-6ba69ed68a39" 
+          (reference "H4") 
+          (unit 1))))) 
+  (text "I. Mechanical mounting" 
+    (at 15 18 0) 
+    (effects 
+      (font 
+        (size 3 3)) 
+      (justify left)) 
+    (uuid "af3e74f2-d258-5093-b9b1-ff3aa3b9df4a")))

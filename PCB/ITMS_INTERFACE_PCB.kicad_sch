@@ -1,0 +1,253 @@
+(kicad_sch 
+  (version 20230121) 
+  (generator eeschema) 
+  (uuid "58c9365f-ec30-52a7-98fc-0e15b15bee29") 
+  (paper "A4") 
+  (title_block 
+    (title "ITMS Interface PCB") 
+    (rev "A-prototype")) 
+  (lib_symbols) 
+  (sheet 
+    (at 30 50) 
+    (size 70 22) 
+    (fields_autoplaced) 
+    (stroke 
+      (width 0.15) 
+      (type solid)) 
+    (fill 
+      (color 0 0 0 0.0000)) 
+    (uuid "9b6f0ff7-f8d1-5e81-a1b3-897cd1295eab") 
+    (property "Sheetname" "F. Power management" 
+      (at 30 49.20 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)) 
+        (justify left))) 
+    (property "Sheetfile" "F_Power.kicad_sch" 
+      (at 30 73.50 0) 
+      (effects 
+        (font 
+          (size 1.0 1.0)) 
+        (justify left))) 
+    (instances 
+      (project "ITMS_INTERFACE_PCB" 
+        (path "/58c9365f-ec30-52a7-98fc-0e15b15bee29" 
+          (page "2"))))) 
+  (sheet 
+    (at 120 50) 
+    (size 70 22) 
+    (fields_autoplaced) 
+    (stroke 
+      (width 0.15) 
+      (type solid)) 
+    (fill 
+      (color 0 0 0 0.0000)) 
+    (uuid "5436f665-08a4-50e9-8604-2852932c913e") 
+    (property "Sheetname" "G. Input protection" 
+      (at 120 49.20 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)) 
+        (justify left))) 
+    (property "Sheetfile" "G_Protection.kicad_sch" 
+      (at 120 73.50 0) 
+      (effects 
+        (font 
+          (size 1.0 1.0)) 
+        (justify left))) 
+    (instances 
+      (project "ITMS_INTERFACE_PCB" 
+        (path "/58c9365f-ec30-52a7-98fc-0e15b15bee29" 
+          (page "3"))))) 
+  (sheet 
+    (at 210 50) 
+    (size 70 22) 
+    (fields_autoplaced) 
+    (stroke 
+      (width 0.15) 
+      (type solid)) 
+    (fill 
+      (color 0 0 0 0.0000)) 
+    (uuid "bdffe5bf-168a-591b-9e3f-d37f4d4e7d88") 
+    (property "Sheetname" "A. PYNQ-Z2 interface" 
+      (at 210 49.20 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)) 
+        (justify left))) 
+    (property "Sheetfile" "A_PYNQ.kicad_sch" 
+      (at 210 73.50 0) 
+      (effects 
+        (font 
+          (size 1.0 1.0)) 
+        (justify left))) 
+    (instances 
+      (project "ITMS_INTERFACE_PCB" 
+        (path "/58c9365f-ec30-52a7-98fc-0e15b15bee29" 
+          (page "4"))))) 
+  (sheet 
+    (at 30 90) 
+    (size 70 22) 
+    (fields_autoplaced) 
+    (stroke 
+      (width 0.15) 
+      (type solid)) 
+    (fill 
+      (color 0 0 0 0.0000)) 
+    (uuid "5a8d4866-4a48-5e81-91bd-a031f875436b") 
+    (property "Sheetname" "B. STM32 interface" 
+      (at 30 89.20 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)) 
+        (justify left))) 
+    (property "Sheetfile" "B_STM32.kicad_sch" 
+      (at 30 113.50 0) 
+      (effects 
+        (font 
+          (size 1.0 1.0)) 
+        (justify left))) 
+    (instances 
+      (project "ITMS_INTERFACE_PCB" 
+        (path "/58c9365f-ec30-52a7-98fc-0e15b15bee29" 
+          (page "5"))))) 
+  (sheet 
+    (at 120 90) 
+    (size 70 22) 
+    (fields_autoplaced) 
+    (stroke 
+      (width 0.15) 
+      (type solid)) 
+    (fill 
+      (color 0 0 0 0.0000)) 
+    (uuid "720da93e-ea9d-593f-87d4-0b14a06ab07e") 
+    (property "Sheetname" "C. UART and level buffering" 
+      (at 120 89.20 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)) 
+        (justify left))) 
+    (property "Sheetfile" "C_UART.kicad_sch" 
+      (at 120 113.50 0) 
+      (effects 
+        (font 
+          (size 1.0 1.0)) 
+        (justify left))) 
+    (instances 
+      (project "ITMS_INTERFACE_PCB" 
+        (path "/58c9365f-ec30-52a7-98fc-0e15b15bee29" 
+          (page "6"))))) 
+  (sheet 
+    (at 210 90) 
+    (size 70 22) 
+    (fields_autoplaced) 
+    (stroke 
+      (width 0.15) 
+      (type solid)) 
+    (fill 
+      (color 0 0 0 0.0000)) 
+    (uuid "d95ba4e5-6130-5de5-8451-545398353ada") 
+    (property "Sheetname" "D. Quadrature encoder" 
+      (at 210 89.20 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)) 
+        (justify left))) 
+    (property "Sheetfile" "D_Encoder.kicad_sch" 
+      (at 210 113.50 0) 
+      (effects 
+        (font 
+          (size 1.0 1.0)) 
+        (justify left))) 
+    (instances 
+      (project "ITMS_INTERFACE_PCB" 
+        (path "/58c9365f-ec30-52a7-98fc-0e15b15bee29" 
+          (page "7"))))) 
+  (sheet 
+    (at 30 130) 
+    (size 70 22) 
+    (fields_autoplaced) 
+    (stroke 
+      (width 0.15) 
+      (type solid)) 
+    (fill 
+      (color 0 0 0 0.0000)) 
+    (uuid "a9028dbf-df57-5011-817e-c05489fb551b") 
+    (property "Sheetname" "E. Contactless sensor interfaces" 
+      (at 30 129.20 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)) 
+        (justify left))) 
+    (property "Sheetfile" "E_Sensors.kicad_sch" 
+      (at 30 153.50 0) 
+      (effects 
+        (font 
+          (size 1.0 1.0)) 
+        (justify left))) 
+    (instances 
+      (project "ITMS_INTERFACE_PCB" 
+        (path "/58c9365f-ec30-52a7-98fc-0e15b15bee29" 
+          (page "8"))))) 
+  (sheet 
+    (at 120 130) 
+    (size 70 22) 
+    (fields_autoplaced) 
+    (stroke 
+      (width 0.15) 
+      (type solid)) 
+    (fill 
+      (color 0 0 0 0.0000)) 
+    (uuid "a13f2c61-8db8-562a-a70f-6b43208c3bb4") 
+    (property "Sheetname" "H. Debug and programming" 
+      (at 120 129.20 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)) 
+        (justify left))) 
+    (property "Sheetfile" "H_Debug.kicad_sch" 
+      (at 120 153.50 0) 
+      (effects 
+        (font 
+          (size 1.0 1.0)) 
+        (justify left))) 
+    (instances 
+      (project "ITMS_INTERFACE_PCB" 
+        (path "/58c9365f-ec30-52a7-98fc-0e15b15bee29" 
+          (page "9"))))) 
+  (sheet 
+    (at 210 130) 
+    (size 70 22) 
+    (fields_autoplaced) 
+    (stroke 
+      (width 0.15) 
+      (type solid)) 
+    (fill 
+      (color 0 0 0 0.0000)) 
+    (uuid "e363c55b-3982-5b50-af49-6ba69ed68a39") 
+    (property "Sheetname" "I. Mechanical mounting" 
+      (at 210 129.20 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)) 
+        (justify left))) 
+    (property "Sheetfile" "I_Mechanical.kicad_sch" 
+      (at 210 153.50 0) 
+      (effects 
+        (font 
+          (size 1.0 1.0)) 
+        (justify left))) 
+    (instances 
+      (project "ITMS_INTERFACE_PCB" 
+        (path "/58c9365f-ec30-52a7-98fc-0e15b15bee29" 
+          (page "10"))))) 
+  (text "ITMS Interface PCB: hierarchical top sheet. Inter-sheet connections use global labels." 
+    (at 30 32 0) 
+    (effects 
+      (font 
+        (size 2.5 2.5)) 
+      (justify left)) 
+    (uuid "953ddc8c-68c8-576e-a1ad-3e2a50f73b40")) 
+  (sheet_instances 
+    (path "/" 
+      (page "1"))))
