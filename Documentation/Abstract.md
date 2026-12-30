@@ -1,0 +1,9 @@
+# Abstract
+
+The Indigenous Contactless Integrated Track Monitoring System (ITMS) is a proposed modular engineering platform for contactless acquisition and processing of selected railway-track-related measurements. The design combines a contactless sensing subsystem, an STM32 microcontroller for embedded acquisition and control, a PYNQ-Z2 platform based on the Zynq-7000 architecture for programmable-logic processing, a Raspberry Pi 3 for supervisory computing, and a custom interface printed circuit board designed using KiCad.
+
+The proposed architecture separates sensor interfacing and embedded control from deterministic or parallel data-processing functions and higher-level logging and visualization. The sensor interface PCB is intended to provide organized connectivity, appropriate signal conditioning and power distribution after the sensor technologies and electrical requirements are finalized. The STM32 is intended to manage sensor-side tasks and communication. The PYNQ-Z2 programmable logic is intended to accelerate selected processing stages, while the Raspberry Pi 3 is intended to manage inspection sessions, data storage and a monitoring interface.
+
+The design-stage work focuses on requirements definition, subsystem partitioning, interface planning, RTL and firmware architecture, PCB engineering, and a structured verification methodology. Sensor models, exact measured parameters, mechanical geometry, packet definitions, algorithms, calibration procedures and performance targets must be confirmed before implementation claims can be made. The system is intended as a student/research prototype and is not a certified railway inspection instrument.
+
+**Keywords:** railway track monitoring, contactless sensing, FPGA, Verilog RTL, PYNQ-Z2, Zynq-7020, STM32, Raspberry Pi 3, KiCad, embedded systems, hardware/software co-design.
